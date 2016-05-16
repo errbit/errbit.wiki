@@ -37,6 +37,10 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
  * [PetroFeed](http://www.petrofeed.com)
  * [Brewhouse](http://brewhouse.io)
 
+### China
+
+ * [HuantengSmart](http://www.huantengsmart.com)
+
 ### Czech Republic
 
  * [NetBrick s.r.o.](http://netbrick.eu/)
