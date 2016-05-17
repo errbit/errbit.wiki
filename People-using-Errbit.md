@@ -39,7 +39,7 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
 
 ### China
 
- * [HuantengSmart](http://www.huantengsmart.com)
+ * [HuantengSmart](http://errbit.huantengsmart.com)
 
 ### Czech Republic
 
