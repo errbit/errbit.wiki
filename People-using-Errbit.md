@@ -32,8 +32,6 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
 ### Bulgaria
 
 * [Xenium LTD](http://xenium.bg/)
-* [Infosimples](https://infosimples.com/)
-* [Jera](http://jera.com.br)
 
 ### Canada
 
