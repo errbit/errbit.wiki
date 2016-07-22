@@ -140,6 +140,7 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
 ### Switzerland
 
  * [ASMALLWORLD](https://www.asmallworld.com/)
+ * [Mario App](https://marioapp.io/)
 
 ### Taiwan
 
