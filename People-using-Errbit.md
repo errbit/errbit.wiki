@@ -119,6 +119,7 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
  * [Digitalheads](http://digitalheads.pl/)
  * [Visuality](http://www.visuality.pl/)
  * [BrandON Media](http://brandonmedia.de/)
+ * [PriceLab - Price intelligence for brands and retailers](http://www.pricelab.co/)
 
 ### Russia
 
