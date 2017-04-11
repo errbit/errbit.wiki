@@ -134,6 +134,8 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
  * [NSA Ltd.](http://nsa-ltd.ru/)
  * [BrandyMint LLC](http://brandymint.ru/)
  * [ITBeaver](http://itbeaver.co/)
+ * [Techinform](https://techinform.pro/)
+
 
 ### South Africa
 
