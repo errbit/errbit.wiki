@@ -23,6 +23,7 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
 ### Belarus
 
  * [Brainspec](http://brainspec.com/)
+ * [Rubyroid Labs](https://rubyroidlabs.com/)
 
 ### Brazil
 
