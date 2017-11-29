@@ -158,6 +158,7 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
 
  * [ASMALLWORLD](https://www.asmallworld.com/)
  * [Mario App](https://marioapp.io/)
+ * [Puzzle ITC GmbH](https://puzzle.ch/)
 
 ### Taiwan
 
