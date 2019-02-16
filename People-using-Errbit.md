@@ -179,6 +179,7 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
 
  * [rapporter.net](http://rapporter.net)
  * [Elvie](https://www.elvie.com)
+ * [Go Free Range Ltd](https://gofreerange.com)
 
 ### United States
 
