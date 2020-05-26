@@ -46,6 +46,7 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
  * [Brewhouse](http://brewhouse.io)
  * [exana.io](https://exana.io)
  * [BCI](http://www.bisscomm.com)
+ * [Eager](https://eager.app)
 
 ### China
 
