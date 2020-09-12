@@ -36,6 +36,7 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
 
 * [Xenium LTD](http://xeniumcompany.com/)
 * [berry online LTD](http://berry.bg/)
+* [evedo](https://evedo.co)
 
 ### Canada
 
