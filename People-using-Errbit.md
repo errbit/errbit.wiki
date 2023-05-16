@@ -49,6 +49,7 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
  * [exana.io](https://exana.io)
  * [BCI](http://www.bisscomm.com)
  * [Eager Help Desk](https://eager.app)
+ * [Ting](https://ting.com)
 
 ### China
 
