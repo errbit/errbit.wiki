@@ -128,7 +128,7 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
 
 ### Pakistan
  * [Epicbuzz](http://www.epicbuzz.net/)
- * [Cybernest] (https://www.cybernest.com/)
+ * [Cybernest](https://www.cybernest.com/)
 
 ### Poland
  * [Holidio](http://holidio.pl/)
