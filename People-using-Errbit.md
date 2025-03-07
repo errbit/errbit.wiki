@@ -123,6 +123,13 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
  * [Adcombi](http://www.adcombi.com) 
  * [Shop2market](http://shop2market.com) 
 
+### Nepal
+ * [Invoice Work](https://www.invoicework.com)
+ * [Leave Balance - Employee Time Off Management](https://www.leavebalance.com) 
+ * [Lucid Hire - ATS](https://www.lucidhire.com/) 
+ * [Truemark](https://www.truemark.dev/)
+
+
 ### Norway
  * [MakePlans - Online booking/scheduling](http://makeplans.net)
 
