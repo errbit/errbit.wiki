@@ -62,6 +62,9 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
  * [Jan Čejka](http://jancejka.cz/)
  * [Blueberry](https://blueberry.io/)
 
+### Estonia
+ * [Autobahn Technologies](https://autobahn.tech/)
+
 ### France
 
 * [shazino](http://www.shazino.com)
