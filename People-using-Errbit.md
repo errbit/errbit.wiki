@@ -186,6 +186,10 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
 
 * [Pisano](https://www.pisano.co)
 
+### Uganda
+
+* [Relworx](https://relworx.com)
+
 ### Ukraine
 
  * [Teamvoy](http://teamvoy.com/)
