@@ -167,7 +167,7 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
 
  * [Bolsanova](http://bolsanova.com/)
  * [Foundum](http://www.foundum.com/)
- * [JustLanded] (https://www.justlanded.com)
+ * [JustLanded](https://www.justlanded.com)
  * [NoSoloSoftware](https://nosolosoftware.es/?locale=en)
 
 ### Switzerland
